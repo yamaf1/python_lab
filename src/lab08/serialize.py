@@ -39,3 +39,11 @@ def students_from_json(path: str | Path) -> list[dict]:
             raise ValueError(f"Ошибка при записи №{i + 1}: {e}") from e
 
     return students
+
+if __name__ == "__main__":
+    base = Path("data/lab08")
+    students = students_from_json(base / "students_input.json")
+    for s in students:
+        print(format_student(s))
+    students_to_json(students, base / "students_output.json")
+    print(f"Записано: {len(students)}")
