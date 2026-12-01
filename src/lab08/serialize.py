@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 from src.lab04.io_txt_csv import ensure_parent_dir
-from src.lab08.models import student_from_dict, student_to_dict
+from src.lab08.models import student_from_dict, student_to_dict, format_student
 
 def students_to_json(students: list[dict], path: str | Path) -> None:
     """Сохраняет список записей студентов в JSON-файл."""
